@@ -12,7 +12,7 @@ Unlike a traditional first-come-first-served queue, PatientTriage.ai continuousl
 
 ## Live Demo
 
-**Frontend:** [https://tritects-patient-triage-ai.vercel.app/](https://patienttriage-ai-five.vercel.app/)
+**Frontend:** [Link to Webpage](https://patienttriage-ai-five.vercel.app/)
 
 The application is deployed using:
 
