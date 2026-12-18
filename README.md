@@ -17,7 +17,7 @@ Unlike a traditional first-come-first-served queue, PatientTriage.ai continuousl
 The application is deployed using:
 
 * Frontend: Vercel
-* Backend: Railway
+* Backend: Render
 * API Framework: FastAPI
 * Machine Learning: Scikit-learn
 * ML Model: RandomForestRegressor
