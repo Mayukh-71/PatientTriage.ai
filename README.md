@@ -686,6 +686,11 @@ PatientTriage.ai is a full-stack AI and systems engineering project combining:
 
 ---
 
+# Authors
+
+**Mayukh Paul** and **Om Pandey**  
+Indian Institute of Technology Kharagpur
+
 # Disclaimer
 
 This project is intended strictly for educational, research, and simulation purposes.
